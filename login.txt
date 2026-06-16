@@ -1,0 +1,8 @@
+login page  
+accept username &password
+session store
+redirect to welcome page
+logout 
+
+python -m venv venv
+venv\script\activate
